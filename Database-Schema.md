@@ -32,7 +32,7 @@ Column Name | Data Type | Details
 `beer_id` | integer | not null, foreign key referencing `id` column on `Beers` table
 `review` | string | not null
 `photo_url` | string | not null
-`rating` | decimal | not null
+`rating` | numeric(3, 2) | not null
 `serving_style` | string | not null
 `purchased_location` | string | not null | foreign key referencing `name` column on `Breweries` table
 
@@ -45,7 +45,7 @@ Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
 `name` | string | not null, unique
-`abv` | decimal | not null
+`abv` | numeric(3, 2) | not null
 `ibu` | integer | not null
 `brewery_name` | string | not null, foreign key referencing `Breweries`
 `beer_type` | string | not null, foreign key referencing `name` column on `Beer Types` table
