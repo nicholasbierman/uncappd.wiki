@@ -47,7 +47,7 @@ Column Name | Data Type | Details
 `name` | string | not null, unique
 `abv` | numeric(3, 2) | not null
 `ibu` | integer | not null
-`brewery_name` | string | not null, foreign key referencing `Breweries`
+`brewery_id` | string | not null, foreign key referencing `Breweries`
 `beer_type` | string | not null, foreign key referencing `name` column on `Beer Types` table
 `beer_description` | string | not null, unique
 `createdAt` | datetime | not null
