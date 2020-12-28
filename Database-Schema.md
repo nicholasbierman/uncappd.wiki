@@ -29,6 +29,7 @@ Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
 `user_id` | integer | not null, foreign key referencing `id` column on `Users` table
+`beer` | string | not null, foreign key referencing `name` column on `Beers` table
 `review` | string | not null
 `photo_url` | string | not null
 `rating` | decimal | not null
