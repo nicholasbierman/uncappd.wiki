@@ -36,6 +36,9 @@ Column Name | Data Type | Details
 `serving_style` | string | not null
 `purchased_location` | string | not null | foreign key referencing `name` column on `Breweries` table
 
+* `Checkins` hasOne `Beers` association
+* `Checkins hasOne `Breweries` association
+
 
 ## `Beers`
 Column Name | Data Type | Details
@@ -49,7 +52,9 @@ Column Name | Data Type | Details
 `beer_description` | string | not null, unique
 `createdAt` | datetime | not null
 
-## `Beer Types`
+* `Beers` hasOne `Beer_Types` association
+
+## `Beer_Types`
 Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
