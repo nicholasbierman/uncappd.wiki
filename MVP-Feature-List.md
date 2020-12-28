@@ -19,7 +19,8 @@
 
 # 5. Profile
 * Users can have a public profile of their own reviews
-* Users can see their total reviews, unique reviews, number of badges, and number of friends
+* Users can see their total reviews, unique reviews 
+* BONUS: number of badges, and number of friends
 
 # 6. Production README
 * Brief explanation of what the app is and does
