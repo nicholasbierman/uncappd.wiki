@@ -19,22 +19,33 @@ Column Name | Data Type | Details
 `description` | string | not null
 `logoUrl` | string | not null
 
+## `Checkins`
+Column Name | Data Type | Details
+----------- | --------- | -------
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key referencing `id` column on `Users` table
+`review` | string | not null
+`photo_url` | string | not null
+`rating` | decimal | not null
+`serving_style` | string | not null
+`purchased_location` | string | not null | foreign key referencing `name` column on `Breweries` table
+
 
 ## `Beers`
 Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
 `name` | string | not null, unique
-`brewery_id` | string | not null, foreign key referencing `Breweries`
-`beer_type` | string | not null, foreign key referencing `Styles`
-`description` | string | not null, unique
+`brewery_name` | string | not null, foreign key referencing `Breweries`
+`beer_type` | string | not null, foreign key referencing `name` column on `Beer Types` table
+`beer_description` | string | not null, unique
 
-## `Styles`
+## `Beer Types`
 Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
 `name` | string | not null, unique
-`description` | string | not null
+`beer_type_description` | string | not null
 
 
 
