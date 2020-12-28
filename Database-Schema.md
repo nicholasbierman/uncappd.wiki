@@ -10,7 +10,7 @@ Column Name | Data Type | Details
 `createdAt` | datetime | not null
 `updatedAt` | datetime | not null
 
-* `Users` hasMany `Checkins` Sequelize association
+* `Users` hasMany `Checkins` association
 
 ## `Breweries`
 Column Name | Data Type | Details
@@ -21,6 +21,8 @@ Column Name | Data Type | Details
 `description` | string | not null
 `logoUrl` | string | not null
 `createdAt` | datetime | not null
+
+* `Breweries` hasMany `Beers` association
 
 ## `Checkins`
 Column Name | Data Type | Details
