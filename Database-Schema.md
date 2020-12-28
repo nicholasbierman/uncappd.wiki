@@ -19,7 +19,7 @@ Column Name | Data Type | Details
 `name` | string | not null
 `location` | string | not null
 `description` | string | not null
-`logoUrl` | string | not null
+`logo_url` | string | not null
 `createdAt` | datetime | not null
 
 * `Breweries` hasMany `Beers` association
