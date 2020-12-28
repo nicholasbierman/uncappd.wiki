@@ -41,6 +41,7 @@ Column Name | Data Type | Details
 `brewery_name` | string | not null, foreign key referencing `Breweries`
 `beer_type` | string | not null, foreign key referencing `name` column on `Beer Types` table
 `beer_description` | string | not null, unique
+`createdAt` | datetime | not null
 
 ## `Beer Types`
 Column Name | Data Type | Details
