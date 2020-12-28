@@ -10,7 +10,7 @@ Column Name | Data Type | Details
 `createdAt` | datetime | not null
 `updatedAt` | datetime | not null
 
-* `Users` hasMany `Checkins` sequelize association
+* `Users` hasMany `Checkins` Sequelize association
 
 ## `Breweries`
 Column Name | Data Type | Details
