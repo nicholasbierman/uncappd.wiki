@@ -20,6 +20,7 @@ Column Name | Data Type | Details
 `location` | string | not null
 `description` | string | not null
 `logoUrl` | string | not null
+`createdAt` | datetime | not null
 
 ## `Checkins`
 Column Name | Data Type | Details
@@ -38,6 +39,8 @@ Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
 `name` | string | not null, unique
+`abv` | decimal | not null
+`ibu` | integer | not null
 `brewery_name` | string | not null, foreign key referencing `Breweries`
 `beer_type` | string | not null, foreign key referencing `name` column on `Beer Types` table
 `beer_description` | string | not null, unique
