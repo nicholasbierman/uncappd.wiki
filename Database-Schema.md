@@ -37,7 +37,7 @@ Column Name | Data Type | Details
 `purchased_location` | string | not null | foreign key referencing `name` column on `Breweries` table
 
 * `Checkins` hasOne `Beers` association
-* `Checkins hasOne `Breweries` association
+* `Checkins` hasOne `Breweries` association
 
 
 ## `Beers`
