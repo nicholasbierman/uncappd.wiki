@@ -23,6 +23,7 @@ Column Name | Data Type | Details
 `createdAt` | datetime | not null
 
 * `Breweries` hasMany `Beers` association
+* `Breweries` belongsTo `Checkins` association
 
 ## `Checkins`
 Column Name | Data Type | Details
@@ -35,9 +36,6 @@ Column Name | Data Type | Details
 `rating` | numeric(3, 2) | not null
 `serving_style` | string | not null
 `purchased_location` | string | not null | foreign key referencing `name` column on `Breweries` table
-
-* `Checkins` hasOne `Beers` association
-* `Checkins` hasOne `Breweries` association
 
 
 ## `Beers`
@@ -53,6 +51,7 @@ Column Name | Data Type | Details
 `createdAt` | datetime | not null
 
 * `Beers` hasOne `Beer_Types` association
+* `Beers` belongsTo `Checkin` association
 
 ## `Beer_Types`
 Column Name | Data Type | Details
